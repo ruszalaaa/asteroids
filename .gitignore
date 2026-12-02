@@ -11,3 +11,4 @@ wheels/
 
 # Project related files
 game_state.jsonl
+game_events.jsonl
